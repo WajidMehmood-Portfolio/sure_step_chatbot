@@ -1,0 +1,8 @@
+{
+  "name": "Sure Step AI",
+  "description": "A friendly dedicated foot care chatbot for diabetic patients, providing educational support and guidance through conversation.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
